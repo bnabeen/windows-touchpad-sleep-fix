@@ -61,7 +61,7 @@ if (-not $tp) {
     Stop-Install 'No I2C HID touchpad (PNP0C50) was found. This fix only applies to I2C touchpads; run Diagnose.cmd for details.'
 }
 if (-not $tp.Present) {
-    Stop-Install "The touchpad ($($tp.InstanceId)) is not present right now. Do a full shutdown (shutdown /s /full /t 0), start again, then re-run the installer."
+    Stop-Install "The touchpad ($($tp.InstanceId)) is not present right now. Do a full shutdown (shutdown /s /t 0), start again, then re-run the installer."
 }
 Say "Touchpad: $($tp.FriendlyName)  [$($tp.InstanceId)]"
 New-Item -ItemType Directory -Path $AppDir, $DataDir, $BackDir -Force | Out-Null

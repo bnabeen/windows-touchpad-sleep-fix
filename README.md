@@ -93,7 +93,7 @@ Full technical explanation: **[docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md)**
 If Ctrl+Alt+T reports **"NOT recoverable in software"**, cut the power completely:
 
 ```powershell
-shutdown /s /full /t 0
+shutdown /s /t 0
 ```
 
 Then unplug the charger, hold the power button for 15-20 seconds, and start the laptop again.

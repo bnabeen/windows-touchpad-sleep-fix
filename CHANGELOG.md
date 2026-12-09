@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fixed: the full power-off advice said `shutdown /s /full /t 0`, but `shutdown.exe` has no `/full` switch and only prints its usage text. It now says `shutdown /s /t 0`, which from the command line is already a full (non-hybrid) shutdown.
+
 ## 1.0.0 - 2026-12-09
 
 First public release.

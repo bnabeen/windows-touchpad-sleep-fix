@@ -31,7 +31,7 @@ How to read the results:
 ## Common questions
 
 **The touchpad is still dead after Ctrl+Alt+T.**
-Look at the last lines of `Status.cmd`. If they say "NOT recoverable in software", the hardware or firmware is latched in a bad state. Run `shutdown /s /full /t 0`, unplug the charger, hold the power button for 15-20 seconds, then start the laptop. If this happens often, install with `-DisableFastStartup`.
+Look at the last lines of `Status.cmd`. If they say "NOT recoverable in software", the hardware or firmware is latched in a bad state. Run `shutdown /s /t 0`, unplug the charger, hold the power button for 15-20 seconds, then start the laptop. If this happens often, install with `-DisableFastStartup`.
 
 **Installer says "No I2C HID touchpad was found".**
 Your touchpad uses PS/2, SMBus or USB. Check whether it shows under *Mice and other pointing devices* as "Synaptics SMBus TouchPad", "ELAN PS/2 Port" or similar. Those need the vendor's driver from your laptop manufacturer's support site.

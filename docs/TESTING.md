@@ -61,7 +61,7 @@ With the fix installed, do each action, then use the touchpad straight away. Bef
 | 3 | The same on battery | 5 | |
 | 4 | Close the lid, wait 1 min, open | 2 | |
 | 5 | Lock and leave it until it sleeps on its own (idle sleep) | 1 | |
-| 6 | Full shutdown (`shutdown /s /full /t 0`) and start | 2 | |
+| 6 | Full shutdown (`shutdown /s /t 0`) and start | 2 | |
 | 7 | Hibernate (`shutdown /h`) and resume | 1 | |
 | 8 | Normal use for a full day | 1 | |
 

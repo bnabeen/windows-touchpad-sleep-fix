@@ -85,7 +85,7 @@ Write-Log ('after:  TOUCHPAD = ' + (Format-Device $tp))
 
 $code = 0
 if (-not $tp -or -not $tp.Present -or $tp.Status -ne 'OK') {
-    Write-Log 'RESULT: touchpad NOT recoverable in software. Do a full power-off: shutdown /s /full /t 0, unplug AC, hold power 15-20 s.'
+    Write-Log 'RESULT: touchpad NOT recoverable in software. Do a full power-off: shutdown /s /t 0, unplug AC, hold power 15-20 s.'
     $code = 2
 } else {
     Write-Log 'RESULT: touchpad OK'

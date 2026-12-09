@@ -33,7 +33,7 @@ The touchpad stopped responding after sleep or lock, sometimes during use, while
 |---|---|---|
 | T1 | `pnputil /restart-device ACPI\AMDI0030\0` | GPIO Code 43 -> OK. Touchpad **still missing** |
 | T2 | Restart I2C controller + `pnputil /scan-devices` | Touchpad **still missing** (firmware state latched after the crash) |
-| T3 | Full shutdown (`/full`), charger unplugged, power button held 20 s | Touchpad **works** |
+| T3 | Full shutdown (`shutdown /s /t 0`), charger unplugged, power button held 20 s | Touchpad **works** |
 | T5 | Touchpad stopped **during use**, with no sleep | All devices **OK and present**, but no input (mode B) |
 | T6 | `pnputil /restart-device ACPI\SYNA2BA6\5` | Touchpad **restored** |
 | T7/T8 | Extracted Lenovo's AMD Chipset Driver package and compared drivers with signatures stripped | `amdgpio2.sys` is **identical code** to the installed one; Lenovo's I2C driver is *older*. A driver change would not help |
