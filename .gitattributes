@@ -1,0 +1,6 @@
+# Windows scripts must keep CRLF line endings, or cmd.exe can misparse .cmd files.
+*.cmd  text eol=crlf
+*.bat  text eol=crlf
+*.ps1  text eol=crlf
+*.md   text eol=lf
+LICENSE text eol=lf

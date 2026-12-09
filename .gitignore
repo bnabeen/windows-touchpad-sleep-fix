@@ -1,0 +1,17 @@
+# Diagnostic output and logs. These may contain machine details; never commit them.
+/touchpad-report*.md
+*.log
+*.reg
+settings*.json
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.vscode/
+*.zip
+
+# Private working files (diagnosis report with serial number, superseded first kit). Never publish.
+_local/
+
+# Integration test output
+tests/results/
